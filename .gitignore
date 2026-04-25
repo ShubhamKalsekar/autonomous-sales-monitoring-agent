@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+agent_log.txt
+incident_memory.json
+*.exe
+LLM_free_version_on_local_machine/
